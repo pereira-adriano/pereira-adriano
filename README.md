@@ -10,11 +10,10 @@ and **computer vision** to design efficient and explainable AI solutions.
 
 ### 🔬 Research & Technical Interests
 
-- 👁️ **Computer Vision** — Image processing, feature extraction, segmentation, and object detection  
-- 🧠 **Weightless Neural Networks (WiSARD, BTHOWeN, DWN)** — Efficient, interpretable, and memory-based learning models  
+- 👁️ **Computer Vision** — Image processing, feature extraction, and object detection  
+- 🧠 **Weightless Neural Networks (WiSARD, BTHOWeN, DWN)** — Efficient and memory-based learning models  
 - 🚢 **Maritime Object Detection & Scene Understanding** — Vessel and environmental perception from aerial/drone imagery  
 - ⚙️ **Edge AI and TinyML** — Lightweight neural models for embedded and low-power devices  
-- 🔋 **Energy-Efficient Inference** — Reducing computational and energy costs in AI workloads  
 - 🕶️ **XR and Simulation-Based Training** — Virtual and mixed reality systems for education and industry
 
 ---
@@ -23,7 +22,7 @@ and **computer vision** to design efficient and explainable AI solutions.
 
 | Project | Description | Repository |
 |----------|--------------|-------------|
-| 🛰️ **Super-Resolution for Maritime Imagery** | Enhancing vessel visibility using ESRGAN and custom degradation pipelines |[🔗 View](https://github.com/pereira-adriano/maritime-super-resolution)|
+| 🛰️ **Super-Resolution for Maritime Imagery** | Enhancing vessel visibility using custom SR model and degradation pipelines |[🔗 View](https://github.com/pereira-adriano/maritime-super-resolution)|
 | ⚓ **Ship Detection with WiSARD Networks** | Hybrid lightweight detector combining MobileNet feature extraction and WiSARD classification |[🔗 View](https://github.com/pereira-adriano/Ship_Detection_with_WNN)|
 | 🍇 **Grape Cluster Counting** | Adaptation of probability-map segmentation for vineyard yield estimation | [🔗 View](https://github.com/artsasse/pergola-grape-count/blob/main/grape_cluster_count.ipynb)|
 | 🕶️ **AXR Simuladores (VR Training Startup)** | XR-based immersive training for contract inspection and safety compliance | 🔒 Private |
@@ -43,10 +42,10 @@ and **computer vision** to design efficient and explainable AI solutions.
 
 **Languages:** Python, C#, JavaScript, C++  
 **AI/ML:** PyTorch, scikit-learn, wisardpkg, torchwnn  
-**Computer Vision:** OpenCV, Pillow, torchvision  
+**Computer Vision:** OpenCV, torchvision, Pillow  
 **VR/XR Development:** Unity 3D, XR Toolkit, Meta Quest 3  
 **Embedded:** Raspberry Pi 4, Pi Pico W, CUDA  
-**Tools:** Git, GitHub, VS Code, Overleaf, Colab Pro  
+**Tools:** Git, GitHub, VS Code, Overleaf  
 
 ---
 
