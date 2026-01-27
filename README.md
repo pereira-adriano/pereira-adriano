@@ -50,18 +50,8 @@ and **computer vision** to design efficient and explainable AI solutions.
 ---
 
 ### 🌐 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adrianogp/)  
-[![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/adrianogp)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/adrianogp/](https://www.linkedin.com/in/adriano-pereira-5b8691225/))  
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@codefrompapers)  
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?logo=google-scholar&logoColor=white)](https://scholar.google.com/)  
-
----
-
-### 📈 GitHub Analytics
-![Adriano’s GitHub stats](https://github-readme-stats.vercel.app/api?username=adrianogp&show_icons=true&theme=tokyonight)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=adrianogp&layout=compact&theme=tokyonight)
-
----
 
 ### ☕ Personal Note
 > *“Simplicity and clarity are not luxuries in engineering — they are requirements.”*
