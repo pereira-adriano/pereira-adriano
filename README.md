@@ -1,6 +1,6 @@
 # 👋 Hi there, I'm Adriano Pereira  
 
-🎓 **Master’s Candidate in Computer Vision** at [PESC – COPPE/UFRJ](https://www.cos.ufrj.br/),  
+🎓 **Master’s in Computer Vision** at [PESC – COPPE/UFRJ](https://www.cos.ufrj.br/),  
 exploring **AI for computer vision and embedded systems**.  
 
 💻 I’m passionate about combining **machine learning**, **lightweight architectures**,  
@@ -34,16 +34,16 @@ and **computer vision** to design efficient and explainable AI solutions.
 ### 🧠 Publications & Academic Work
 - 📄 **“Ship Detection Technique Using Weightless Neural Networks”**, *Fusion 2025* — First Author  
 - 🍇 **“Probability Map-Based Grape Detection and Counting”**, *Fusion 2025* — Co-Author  
-- 📘 **Master’s Dissertation (in progress):** Lightweight models for maritime vessel detection  
+- 📘 **Master’s Dissertation:** Lightweight models for maritime vessel detection  
 
 ---
 
 ### 🧰 Core Technologies
 
-**Languages:** Python, C#, JavaScript, C++  
+**Languages:** Python, C#, JavaScript 
 **AI/ML:** PyTorch, scikit-learn, wisardpkg, torchwnn  
-**Computer Vision:** OpenCV, torchvision, Pillow  
-**VR/XR Development:** Unity 3D, XR Toolkit, Meta Quest 3  
+**Computer Vision:** OpenCV, torchvision  
+**VR/XR Development:** Unity 3D, Meta Quest 3  
 **Embedded:** Raspberry Pi 4, Pi Pico W, CUDA  
 **Tools:** Git, GitHub, VS Code, Overleaf  
 
