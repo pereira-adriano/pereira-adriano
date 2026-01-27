@@ -50,7 +50,7 @@ and **computer vision** to design efficient and explainable AI solutions.
 ---
 
 ### 🌐 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/adrianogp/](https://www.linkedin.com/in/adriano-pereira-5b8691225/))  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adriano-pereira-5b8691225/)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@codefrompapers)  
 
 ### ☕ Personal Note
