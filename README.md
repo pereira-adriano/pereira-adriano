@@ -18,23 +18,15 @@ and **computer vision** to design efficient and explainable AI solutions.
 
 ---
 
-### 🧩 Featured Projects
+### 🧩 Projects
 
 | Project | Description | Repository |
 |----------|--------------|-------------|
-| 🛰️ **Super-Resolution for Maritime Imagery** | Enhancing vessel visibility using custom SR model and degradation pipelines |🔒 Private |
 | ⚓ **Ship Detection with WiSARD Networks** | Hybrid lightweight detector combining MobileNet feature extraction and WiSARD classification |[🔗 View](https://github.com/pereira-adriano/Ship_Detection_with_WNN)|
 | 🍇 **Grape Cluster Counting** | Adaptation of probability-map segmentation for vineyard yield estimation | [🔗 View](https://github.com/artsasse/pergola-grape-count/blob/main/grape_cluster_count.ipynb)|
 | 🕶️ **AXR Simuladores (VR Training Startup)** | XR-based immersive training for contract inspection and safety compliance | 🔒 Private |
 
 > Each repository reflects a part of my academic and technical journey from computer vision research to applied VR systems.
-
----
-
-### 🧠 Publications & Academic Work
-- 📄 **“Ship Detection Technique Using Weightless Neural Networks”**, *Fusion 2025* — First Author  
-- 🍇 **“Probability Map-Based Grape Detection and Counting”**, *Fusion 2025* — Co-Author  
-- 📘 **Master’s Dissertation:** Lightweight models for maritime vessel detection  
 
 ---
 
